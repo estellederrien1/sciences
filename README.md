@@ -27,63 +27,60 @@ https://lindo.com/doc/online_help/lingo20_0/index.html?financial_models.htm
 
 # Optimizations list 
 
-
-In the following fields :
-
-<b>Management :</b><br>
-. Productivity Measurement<br>
-. Break even calculation<br>
-. Balanced scoreyard and KPI's.
-. Decisions analysis ( Uncertainty, Risk)<br>
-. Simulations<br>
-. Quality management<br>
-. Six Sigma<br>
-. Toyota methods<br>
+<b>管理：</b><br>
+. 生产力衡量<br>
+. 盈亏平衡计算<br>
+. 平衡计分卡与关键绩效指标（KPI）<br>
+. 决策分析（不确定性、风险）<br>
+. 模拟<br>
+. 质量管理<br>
+. 六西格玛<br>
+. 丰田管理方法<br>
 
 
-<b>Optimizations :</b><br>
-. 01. Production<br>
-. 02. Blending <br>
-. 03. Networks <br>
-. 04. Knapsacks and Bin Packing <br>
-. 05. Scheduling <br>
-. 06. Project Management<br>
-. 07. Porfolios<br>
-. 08. Cutting stock<br>
-. 09. Multiperiods <br>
-. 10. Planning<br>
-. 11. Pricing<br>
-. 12. Queues<br>
-. 13. Chemical and petroleum<br>
-. 14. Mechanical<br>
-. 15. Geometric<br>
-. 16. Multiples objectives<br>
-. 17. Dynamics<br>
+<b>优化问题：</b><br>
+. 01. 生产<br>
+. 02. 混合<br>
+. 03. 网络<br>
+. 04. 背包与装箱<br>
+. 05. 调度<br>
+. 06. 项目管理<br>
+. 07. 投资组合<br>
+. 08. 下料（切割）<br>
+. 09. 多周期<br>
+. 10. 规划<br>
+. 11. 定价<br>
+. 12. 排队<br>
+. 13. 化学与石油<br>
+. 14. 机械<br>
+. 15. 几何<br>
+. 16. 多目标<br>
+. 17. 动态<br>
 
-<b>Predictive Maths - Probability rules</b><br>
-. Uniform<br>
-. Normal<br>
-. Exponential<br>
-. Discrete<br>
-. Exponential<br>
-. Poisson<br>
-. Probability tree<br>
-. Markov chains
+<b>预测数学——概率法则</b><br>
+. 均匀分布<br>
+. 正态分布<br>
+. 指数分布<br>
+. 离散分布<br>
+. 指数分布<br>
+. 泊松分布<br>
+. 概率树<br>
+. 马尔可夫链
 
-<b>Descriptive Maths</b><br>
-. Linear regression<br>
-. Multiple Linear regression<br>
-. Non Linear regression <br>
-. ODE<br>
+<b>描述性数学</b><br>
+. 线性回归<br>
+. 多元线性回归<br>
+. 非线性回归<br>
+. 常微分方程 (ODE)<br>
 
-<b>Machine learning</b><br>
-. Decision tree<br>
-. Random forest<br>
-. K-neighbors <br>
-. K-means<br>
-. Vector support<br>
-. Naïve beysian<br>
-. Neural networks<br>
+<b>机器学习</b><br>
+. 决策树<br>
+. 随机森林<br>
+. K-近邻<br>
+. K-均值<br>
+. 支持向量机<br>
+. 朴素贝叶斯<br>
+. 神经网络<br>
 
 
 
