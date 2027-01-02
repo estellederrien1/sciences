@@ -1,4 +1,4 @@
-# My Supply chain management , optimizations and probabilities rules notebooks dedicated for factories, business, management etc ...
+# 科学笔记本
 
 
 # Introduction
