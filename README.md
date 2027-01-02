@@ -20,10 +20,9 @@
 
 
 
-Here is a MAJOR Lindo non linear optimizations link : 
+MAJOR Lindo non linear optimizations link : 
 https://lindo.com/doc/online_help/lingo20_0/index.html?financial_models.htm
-I am now able to convert some Lindo optimizations to a Python CPlex optimization, My optimizations skills have really improved and this year will be better ! This is due to my deep maths models analysis I've done past year.
-Concerning linear optimizations, I'm still missing some BIGM studies.
+
 
 
 # Optimizations list 
@@ -61,10 +60,6 @@ In the following fields :
 . 16. Multiples objectives<br>
 . 17. Dynamics<br>
 
-
-# Precision :
-This is not the only field I 'm working on, I also work on Python Maths probability rules, ODES ( Differential equations), and machine learning projects. I can also code a full stack app (Using Vanilla, Vue, Node.js,  Python..) and build some B.I data warehouse and any dashboard using Power B.I or even JS.
-
 <b>Predictive Maths - Probability rules</b><br>
 . Uniform<br>
 . Normal<br>
@@ -91,14 +86,6 @@ This is not the only field I 'm working on, I also work on Python Maths probabil
 . Neural networks<br>
 
 
-
-# Español
-
-Mi idea era crear mis cuadernos también en español, pero, por falta de tiempo, y porque las optimizaciones son las mismas independientemente del idioma, decidí no publicarlos en español, para centrarme solo en las optimizaciones de procesamiento.
-
-Sin embargo, estoy buscando trabajo en un país hispano y podría traducir todo lo que quieras al español.
-
-Categorías de optimizaciones clásicas utilizando Cplex, Gekko, Pulp, Google o Cvxopt y el solucionador de Excel.
 
 
 
